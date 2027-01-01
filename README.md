@@ -1,6 +1,6 @@
 # Fam Alert
 
-This folder is a separate app. It is not part of the AQS Cyber website.
+Fam Alert is a free family safety app. It has its own repository and is separate from the AQS Cyber website.
 
 Free family circle with live location, place alerts, SOS, check-ins, and Protect this drive crash checks.
 
