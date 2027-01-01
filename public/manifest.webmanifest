@@ -1,0 +1,17 @@
+{
+  "name": "Fam Alert",
+  "short_name": "Fam Alert",
+  "description": "Free family location, SOS, and drive protection.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d1412",
+  "theme_color": "#0d1412",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
